@@ -41,7 +41,7 @@ h6 {
   font-weight: normal;
   font-size: 32px;
   line-height: 40px;
-  color: #003473;
+  color: $primary;
 }
 
 h1 {
@@ -55,7 +55,7 @@ h2 {
 }
 
 h2.title {
-  color: $blue-dark;
+  color: $primary;
   font-size: 32px;
   font-family: $font-muli;
 }
@@ -102,7 +102,7 @@ dd {
   font-style: normal;
   line-height: normal;
   letter-spacing: normal;
-  color: #003473 !important;
+  color: $primary !important;
 }
 
 .navbar-collapse {
@@ -127,7 +127,7 @@ dd {
 .title-find-school {
   font-size: 32px;
   line-height: 40px;
-  color: #003473;
+  color: $primary;
 }
 
 .text-h5 {
